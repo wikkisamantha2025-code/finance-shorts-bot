@@ -1,0 +1,7 @@
+moviepy
+google-api-python-client
+transformers
+torch
+pytrends
+requests
+python-dotenv
